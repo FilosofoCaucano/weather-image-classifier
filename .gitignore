@@ -1,27 +1,15 @@
-# Backend
-model/climate_classifier.h5  # Modelo entrenado
-__pycache__/                 # Archivos de caché de Python
-*.pyc                        # Archivos compilados de Python
-*.ipynb_checkpoints          # Checkpoints de Jupyter
-dataset/                     # Dataset completo
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
 
-# Frontend
-node_modules/                # Dependencias de Node.js
-build/                       # Archivos compilados del frontend
-
-# General
-*.log                        # Archivos de log
-*.zip                        # Archivos comprimidos
-*.h5                         # Archivos grandes de modelos
-
-
-# Excluir la carpeta dataset
+# Dataset
 Backend/dataset/
-
-# Ignorar dataset y archivos grandes
-Backend/dataset/
-Backend/model/weather-dataset.zip
 *.zip
 
-Backend/model/climate_classifier.h5
-*.h5
+# Frontend
+node_modules/
+build/
+
+# Logs
+*.log

@@ -1,3 +1,5 @@
+from pathlib import Path
+
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 import tensorflow as tf
@@ -7,7 +9,7 @@ from PIL import Image, UnidentifiedImageError
 app = Flask(__name__)
 CORS(app)
 
-MODEL_PATH = r"C:\Users\Willi\Downloads\ProyectoClasificadorImagenes\NuevoClasificadorImagenesClima\Backend\model\model\model\climate_classifier_v3.h5"
+MODEL_PATH = Path(__file__).resolve().parent / "model" / "model" / "model" / "climate_classifier_v3.h5"
 try:
     model = tf.keras.models.load_model(MODEL_PATH)
 except Exception as e:
@@ -23,7 +25,7 @@ def predict_image(image):
     image = image.resize((128, 128))
     image = np.array(image) / 255.0
     image = np.expand_dims(image, axis=0)
-    predictions = model.predict(image)
+    predictions = model.predict(image, verbose=0)
     class_index = np.argmax(predictions)
     confidence = round(np.max(predictions) * 100, 2)
     return CLASSES[class_index], confidence
