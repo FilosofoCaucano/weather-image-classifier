@@ -2,6 +2,8 @@
 
 Classifies weather photos into **11 classes** with a convolutional neural network built by transfer learning on **MobileNetV2** (TensorFlow/Keras). A **Flask** API serves the model and a **React** app lets you upload an image and see the prediction with its confidence.
 
+![Web app classifying a photo as rainbow with 97.71% confidence](docs/screenshot.png)
+
 **Classes:** dew · fog/smog · frost · glaze · hail · lightning · rain · rainbow · rime · sandstorm · snow
 
 **Result:** 84.1% accuracy on the held-out test set.
@@ -20,7 +22,7 @@ Classifies weather photos into **11 classes** with a convolutional neural networ
 ```
 Backend/
 ├── App.py               # Flask API
-├── model/               # Training notebooks; the trained .h5 is saved here
+├── model/               # Training notebooks and trained models (.h5)
 ├── requirements.txt
 └── Dockerfile
 Frontend/
@@ -30,9 +32,9 @@ Frontend/
 
 ## Getting started
 
-The trained model (`.h5`) and the dataset are not in the repo because of their size.
+The trained model is included in the repo, so you can go straight to step 2. The dataset is not included.
 
-### 1. Train the model
+### 1. Train the model (optional)
 
 Put the dataset in `Backend/dataset/dataset/{train,valid,test}/<class>/` and run `Backend/model/ModeloImagenClima2.ipynb`. It saves the model to `Backend/model/model/model/climate_classifier_v3.h5`, which is where the API looks for it. To use another location, set the `MODEL_PATH` environment variable.
 
