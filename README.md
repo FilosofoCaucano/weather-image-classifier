@@ -1,3 +1,5 @@
+![Cover: a low-poly model of the project](docs/cover.jpg)
+
 # Weather Image Classifier
 
 Classifies weather photos into **11 classes** with a convolutional neural network built by transfer learning on **MobileNetV2** (TensorFlow/Keras). A **Flask** API serves the model and a **React** app lets you upload an image and see the prediction with its confidence.
