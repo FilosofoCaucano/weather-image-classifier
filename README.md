@@ -6,6 +6,10 @@
 
 Classifies weather photos into **11 classes** with a convolutional neural network built by transfer learning on **MobileNetV2** (TensorFlow/Keras). A **Flask** API serves the model and a **React** app lets you upload an image and see the prediction with its confidence.
 
+> **Español:** clasifica fotos del clima en 11 clases, como lluvia, granizo, escarcha o arcoíris, con una red neuronal sobre MobileNetV2. Una API en Flask usa el modelo, y una página en React deja subir una foto y ver la respuesta con su confianza. Acertó el 84,1 % en la prueba.
+>
+> **Português:** classifica fotos do clima em 11 classes, como chuva, granizo, geada ou arco-íris, com uma rede neural sobre a MobileNetV2. Uma API em Flask usa o modelo, e uma página em React permite enviar uma foto e ver a resposta com a sua confiança. Acertou 84,1% no teste.
+
 ![Web app classifying a photo as rainbow with 97.71% confidence](docs/screenshot.png)
 
 **Classes:** dew · fog/smog · frost · glaze · hail · lightning · rain · rainbow · rime · sandstorm · snow
