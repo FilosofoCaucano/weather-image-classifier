@@ -2,6 +2,8 @@
 
 # Weather Image Classifier
 
+[![tests](https://github.com/FilosofoCaucano/weather-image-classifier/actions/workflows/tests.yml/badge.svg)](https://github.com/FilosofoCaucano/weather-image-classifier/actions/workflows/tests.yml)
+
 Classifies weather photos into **11 classes** with a convolutional neural network built by transfer learning on **MobileNetV2** (TensorFlow/Keras). A **Flask** API serves the model and a **React** app lets you upload an image and see the prediction with its confidence.
 
 ![Web app classifying a photo as rainbow with 97.71% confidence](docs/screenshot.png)
